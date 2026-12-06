@@ -1,0 +1,10 @@
+Smith,0.267
+Johnson,0.300
+Williams,0.285
+Brown,0.310
+Jones,0.275
+Miller,0.290
+Davis,0.320
+Wilson,0.280
+Taylor,0.295
+Anderson,0.305
