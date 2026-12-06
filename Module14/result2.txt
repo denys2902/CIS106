@@ -1,0 +1,6 @@
+John Smith
+District: I | Credits: 12
+Tuition: $3,000.00
+Anna Brown
+District: O | Credits: 9
+Tuition: $4,500.00

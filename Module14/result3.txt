@@ -1,0 +1,12 @@
+John Smith
+District: I | Credits: 12
+Tuition: $3,000.00
+Anna Brown
+District: O | Credits: 12
+Tuition: $6,000.00
+Alex Jones
+District: X | Credits: 12
+Tuition: $9,600.00
+Maria Davis
+District: G | Credits: 12
+Tuition: $3,000.00

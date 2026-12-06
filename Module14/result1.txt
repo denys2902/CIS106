@@ -1,0 +1,3 @@
+Employee: John Smith
+Salary: $50,000.00
+Enter bonus rate (example 0.10): Bonus: $5,000.00
