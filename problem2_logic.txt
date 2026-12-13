@@ -1,0 +1,18 @@
+Module 16 - Problem 2: Employee Bonus Calculator with Result File
+
+START
+  Create an Employee with name John Smith and salary 50000.
+  Open the graphical input window.
+  When the Calculate and Save button is clicked:
+    Read the decimal bonus rate.
+    If invalid or negative, display an error and return to input.
+    Otherwise:
+      bonus = salary * rate
+      Display the bonus with two decimal places.
+      Open bonus_results.txt in append mode.
+      If the file does not exist, it is created automatically.
+      Write the name, salary, rate, and bonus to the file.
+      Close the file.
+      Display a saved message.
+      If there is a file error, display an error message.
+END

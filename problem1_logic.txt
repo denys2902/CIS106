@@ -1,0 +1,15 @@
+Module 16 - Problem 1: Employee Bonus Calculator
+Previous program: Module 14, Problem 1
+
+START
+  Create an Employee with name John Smith and salary 50000.
+  Open a graphical window displaying the employee's name and salary.
+  Ask the user to enter a decimal bonus rate.
+  When the Calculate Bonus button is clicked:
+    Read the bonus rate.
+    If the rate is invalid or negative:
+      Show an error message and return to the input window.
+    Otherwise:
+      bonus = salary * rate
+      Display the bonus with a dollar sign and two decimal places.
+END
