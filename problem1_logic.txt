@@ -1,15 +1,17 @@
-Module 16 - Problem 1: Employee Bonus Calculator
-Previous program: Module 14, Problem 1
+Module 15 - Problem 1: Employee and Manager
 
 START
-  Create an Employee with name John Smith and salary 50000.
-  Open a graphical window displaying the employee's name and salary.
-  Ask the user to enter a decimal bonus rate.
-  When the Calculate Bonus button is clicked:
-    Read the bonus rate.
-    If the rate is invalid or negative:
-      Show an error message and return to the input window.
-    Otherwise:
-      bonus = salary * rate
-      Display the bonus with a dollar sign and two decimal places.
+  Define Employee with first name, last name, and salary.
+  Employee.compute_bonus(rate) returns salary * rate.
+  Define Manager as a subclass of Employee.
+  Manager.long_term_bonus() returns salary * 0.40.
+  Create two Employee objects and two Manager objects.
+  FOR each person:
+    Calculate the regular bonus using a 10 percent rate.
+    IF person is a Manager:
+      Calculate and display the long-term bonus.
+    ELSE:
+      Display N/A for long-term bonus.
+    Display the name, position, salary, and regular bonus.
+  END FOR
 END

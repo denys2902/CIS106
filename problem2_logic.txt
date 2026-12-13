@@ -1,18 +1,21 @@
-Module 16 - Problem 2: Employee Bonus Calculator with Result File
+Module 15 - Problem 2: Car and Sportcar
 
 START
-  Create an Employee with name John Smith and salary 50000.
-  Open the graphical input window.
-  When the Calculate and Save button is clicked:
-    Read the decimal bonus rate.
-    If invalid or negative, display an error and return to input.
-    Otherwise:
-      bonus = salary * rate
-      Display the bonus with two decimal places.
-      Open bonus_results.txt in append mode.
-      If the file does not exist, it is created automatically.
-      Write the name, salary, rate, and bonus to the file.
-      Close the file.
-      Display a saved message.
-      If there is a file error, display an error message.
+  Define Car with make, model, and sticker price.
+  Provide methods to return each detail.
+  discount_price = sticker_price * 0.90.
+  Define Sportcar as a subclass of Car.
+  Initialize wheels, engine, and interior to N.
+  Provide a method for each option to set it to Y or N.
+  updated_price = discount_price.
+  IF wheels = Y, add 1000.
+  IF engine = Y, add 3000.
+  IF interior = Y, add 2000.
+  Return updated_price.
+  Create two Car objects and two Sportcar objects.
+  Display car details and discounted prices.
+  FOR all eight possible Y/N combinations:
+    Set the three options on both Sportcar objects.
+    Display both updated prices.
+  END FOR
 END
