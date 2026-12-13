@@ -1,0 +1,4 @@
+stock_id,make,model,year,price
+C001,Lexus,ES 350,2019,25000.0
+C002,Toyota,Camry,2020,22000.0
+C003,Honda,Civic,2021,21000.0

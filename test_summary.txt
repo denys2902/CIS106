@@ -1,0 +1,16 @@
+TEST SUMMARY
+PASS: Start with no CSV; create an empty inventory file.
+PASS: View an empty inventory.
+PASS: Invalid menu selection is handled.
+PASS: Add four cars.
+PASS: Invalid year and negative price are rejected.
+PASS: Duplicate stock ID is rejected.
+PASS: Four-car total = $101,000.00.
+PASS: Case-insensitive search finds an existing vehicle.
+PASS: Missing vehicle returns a clear message.
+PASS: Invalid delete ID and canceled delete do not alter records.
+PASS: Confirmed delete removes the selected car.
+PASS: Three remaining cars have a total value of $68,000.00.
+PASS: Report exports correct records and totals.
+PASS: Quit exits successfully.
+PASS: Reopen program and retrieve all three saved records.

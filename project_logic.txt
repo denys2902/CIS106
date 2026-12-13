@@ -1,0 +1,57 @@
+CAR INVENTORY MANAGER - PROGRAM LOGIC
+
+FRAMEWORK
+  Data: List of dictionaries (one dictionary per car).
+  Each car: stock_id, make, model, year, price.
+  Data file: inventory.csv.
+  Report file: inventory_report.txt.
+
+MAIN
+  Load the saved CSV file into a list.
+  IF the CSV file does not exist, create it with column headings.
+  REPEAT:
+    Display the menu.
+    Read the user's selection.
+    IF selection is 1, call add_car.
+    ELSE IF selection is 2, call view_cars.
+    ELSE IF selection is 3, call find_car.
+    ELSE IF selection is 4, call delete_car.
+    ELSE IF selection is 5, call save_report.
+    ELSE IF selection is 6, display Goodbye and exit the loop.
+    ELSE display an invalid choice message.
+  END REPEAT.
+
+ADD CAR
+  Ask for a stock ID.
+  FOR each car, check if the ID is already used.
+  IF duplicate, display a message and return.
+  Read the make, model, year, and price.
+  Validate text, year, and price.
+  Store the values in a dictionary.
+  Append the dictionary to the list and save the CSV.
+
+VIEW CARS
+  IF the car list is empty, display a message.
+  ELSE display the column headings.
+  FOR each car, display its information and add its price to the total.
+  Display the number of cars and total inventory value.
+
+FIND CAR
+  Read the search term.
+  FOR each car, match the stock ID, make, or model.
+  Store matching cars in a list.
+  Display the matches or a not-found message.
+
+DELETE CAR
+  Ask for the stock ID.
+  FOR each car, compare its ID with the requested ID.
+  IF found, ask the user to confirm.
+  IF confirmed, remove the item and save the updated CSV.
+  ELSE cancel the deletion.
+  IF no match, display a not-found message.
+
+SAVE REPORT
+  Format all vehicle information and totals.
+  Open the report file for writing.
+  Write the report and close the file.
+  Display a saved message.

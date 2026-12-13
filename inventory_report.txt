@@ -1,0 +1,10 @@
+CAR INVENTORY REPORT
+
+Stock ID    Make            Model                   Year           Price
+------------------------------------------------------------------------
+C001        Lexus           ES 350                  2019      $25,000.00
+C002        Toyota          Camry                   2020      $22,000.00
+C003        Honda           Civic                   2021      $21,000.00
+------------------------------------------------------------------------
+Total cars: 3
+Total inventory value: $68,000.00

@@ -1,0 +1,273 @@
+Car Inventory Manager
+Keep track of vehicles, search records, and save inventory reports.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 2
+
+ALL CARS
+No cars in inventory.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 9
+Invalid choice. Enter a number from 1 to 6.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 1
+
+ADD A CAR
+Stock ID: C001
+Make: Lexus
+Model: ES 350
+Year: 2019
+Price ($): 25000
+Car added successfully.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 1
+
+ADD A CAR
+Stock ID: C002
+Make: Toyota
+Model: Camry
+Year: abc
+Enter a valid model year.
+Year: 2020
+Price ($): -5
+Enter a valid nonnegative price.
+Price ($): 22000
+Car added successfully.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 1
+
+ADD A CAR
+Stock ID: C003
+Make: Honda
+Model: Civic
+Year: 2021
+Price ($): 21000
+Car added successfully.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 1
+
+ADD A CAR
+Stock ID: C004
+Make: Ford
+Model: Mustang
+Year: 2022
+Price ($): 33000
+Car added successfully.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 1
+
+ADD A CAR
+Stock ID: c001
+That stock ID already exists.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 2
+
+ALL CARS
+Stock ID    Make            Model                   Year           Price
+------------------------------------------------------------------------
+C001        Lexus           ES 350                  2019      $25,000.00
+C002        Toyota          Camry                   2020      $22,000.00
+C003        Honda           Civic                   2021      $21,000.00
+C004        Ford            Mustang                 2022      $33,000.00
+------------------------------------------------------------------------
+Total cars: 4
+Total inventory value: $101,000.00
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 3
+
+FIND A CAR
+Enter stock ID, make, or model: lexus
+Stock ID    Make            Model                   Year           Price
+------------------------------------------------------------------------
+C001        Lexus           ES 350                  2019      $25,000.00
+------------------------------------------------------------------------
+Total cars: 1
+Total inventory value: $25,000.00
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 3
+
+FIND A CAR
+Enter stock ID, make, or model: Tesla
+No matching cars found.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 4
+
+DELETE A CAR
+Enter stock ID to delete: NOPE
+Stock ID not found.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 4
+
+DELETE A CAR
+Enter stock ID to delete: C004
+Selected: 2022 Ford Mustang
+Delete this car (Y/N)? N
+Delete canceled.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 4
+
+DELETE A CAR
+Enter stock ID to delete: C004
+Selected: 2022 Ford Mustang
+Delete this car (Y/N)? Y
+Car deleted successfully.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 2
+
+ALL CARS
+Stock ID    Make            Model                   Year           Price
+------------------------------------------------------------------------
+C001        Lexus           ES 350                  2019      $25,000.00
+C002        Toyota          Camry                   2020      $22,000.00
+C003        Honda           Civic                   2021      $21,000.00
+------------------------------------------------------------------------
+Total cars: 3
+Total inventory value: $68,000.00
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 5
+Report saved to inventory_report.txt.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 6
+Goodbye!
+Car Inventory Manager
+Keep track of vehicles, search records, and save inventory reports.
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 2
+
+ALL CARS
+Stock ID    Make            Model                   Year           Price
+------------------------------------------------------------------------
+C001        Lexus           ES 350                  2019      $25,000.00
+C002        Toyota          Camry                   2020      $22,000.00
+C003        Honda           Civic                   2021      $21,000.00
+------------------------------------------------------------------------
+Total cars: 3
+Total inventory value: $68,000.00
+
+CAR INVENTORY MANAGER
+1. Add a car
+2. View all cars
+3. Find a car
+4. Delete a car
+5. Save inventory report
+6. Quit
+Select a choice: 6
+Goodbye!
